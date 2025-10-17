@@ -1,0 +1,26 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy<2.0.0
+pillow>=9.0.0
+
+# 3D Gaussian Splatting
+gsplat>=1.0.0
+
+# Diffusion models
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+safetensors>=0.3.0
+
+# Face analysis
+mediapipe>=0.10.0
+insightface>=0.7.0
+onnxruntime-gpu>=1.15.0
+
+# Image processing
+opencv-python>=4.7.0
+
+# Utils
+tqdm>=4.65.0
+pyyaml>=6.0
